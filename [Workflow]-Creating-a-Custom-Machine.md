@@ -63,6 +63,8 @@ Recipes consist of a recipe function and any number of requirements. You can per
 
 This recipe will require ten of any item from any slot with group "input" and output to any slot with group "output" the stack that we inputted, effectively transferring 10 items at a time. As you can see from this example, recipes support marks. The transferItem recipe can also be reused for other machines if need be.
 
+See also: [Recipes](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Recipes)
+
 ## Step 4: JEI
 As can be seen by our example recipe above, recipes can get quite complex. Even that simple recipe would poorly translate to a JEI recipe. The solution is that JEI recipes and machine recipes are actually fully seperate. The representation of a machine in JEI is also seperate from its representation in the machine GUI.
 
