@@ -1,4 +1,4 @@
-## Adding an FluidSlot
+## Adding a FluidSlot
 `FluidSlot Assembly::setFluidSlot(int x, int y, ComponentFace face, int capacity)`
 * x,y - Position of the slot.
 * face - Which side of the machine accesses this slot.
