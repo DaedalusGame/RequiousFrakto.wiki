@@ -12,7 +12,7 @@
 This method affects how the slot reacts to piping fluids in or out. Recipe movements should be unaffected.
 
 ### Setting Hand Access
-`FluidSlot::setHandAccess(boolean input, boolean output, boolean drops)`
+`FluidSlot::allowBucket(boolean input, boolean output, boolean drops)`
 * input - Whether a player can put fluid containers into this slot.
 * output - Whether a player can take fluid containers from this slot.
 * drops - Whether the fluid container drops when the machine is broken.
