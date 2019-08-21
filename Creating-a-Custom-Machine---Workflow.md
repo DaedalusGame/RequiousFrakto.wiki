@@ -25,7 +25,7 @@ The syntax for a machine looks like this:
 <!-- Properties -->
 All further steps expect you to have created a CraftTweaker script where you will be defining machine related stuff, so at this point you should create a .zs file in your scripts folder. Examine the CraftTweaker documentation for further information.
 
-### Step 2: Adding slots
+## Step 2: Adding slots
 Machines have a capacity of 9x5 individual slots. Slots you define for your machine will directly show up on the machine's GUI. In the following example, I will add 2 item slots to the aforementioned item_gate machine:
 ```
 import mods.requious.ComponentFace;
@@ -45,7 +45,7 @@ Every slot can have multiple groups defined for itself. Groups are used to inter
 Most slot types must have a ComponentFace defined, which defines where that slot can be interfaced with from the outside.  
 tl;dr groups are for internal access, faces are for external access.
 
-### Step 3: Recipes
+## Step 3: Recipes
 Once you are happy with the slots you've added to your machine, you can add recipes to transform components placed in those slots.
 ```
 import mods.requious.AssemblyRecipe;
@@ -61,7 +61,7 @@ Recipes consist of a recipe function and any number of requirements. You can per
 
 This recipe will require ten of any item from any slot with group "input" and output to any slot with group "output" the stack that we inputted, effectively transferring 10 items at a time. As you can see from this example, recipes support marks. The transferItem recipe can also be reused for other machines if need be.
 
-### Step 4: JEI
+## Step 4: JEI
 As can be seen by our example recipe above, recipes can get quite complex. Even that simple recipe would poorly translate to a JEI recipe. The solution is that JEI recipes and machine recipes are actually fully seperate. The representation of a machine in JEI is also seperate from its representation in the machine GUI.
 
 So to create a JEI handler for our machine, we need to create a JEI representation first. This is done similar to defining slots as seen in Step 2:
