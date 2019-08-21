@@ -1,5 +1,6 @@
 ## Slot Types
 * [Item Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Item-Slots)
+* [Fluid Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Fluid-Slots)
 
 ## Methods available for all slots
 ### Groups
