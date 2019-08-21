@@ -2,6 +2,7 @@
 * [Item Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Item-Slots)
 * [Fluid Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Fluid-Slots)
 * [Energy Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Energy-Slots)
+* [Laser Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Laser-Slots)
 
 ## Methods available for all slots
 ### Groups
