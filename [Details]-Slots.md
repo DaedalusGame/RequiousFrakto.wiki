@@ -4,6 +4,7 @@
 * [Energy Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Energy-Slots)
 * [Laser Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Laser-Slots)
 * [Selection Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Selection-Slots)
+* [Duration Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Duration-Slots)
 
 ## Methods available for all slots
 ### Groups
