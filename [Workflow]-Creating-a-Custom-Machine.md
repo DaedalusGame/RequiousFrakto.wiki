@@ -45,6 +45,8 @@ Every slot can have multiple groups defined for itself. Groups are used to inter
 Most slot types must have a ComponentFace defined, which defines where that slot can be interfaced with from the outside.  
 tl;dr groups are for internal access, faces are for external access.
 
+See also: [Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails%5D-Slots).
+
 ## Step 3: Recipes
 Once you are happy with the slots you've added to your machine, you can add recipes to transform components placed in those slots.
 ```
