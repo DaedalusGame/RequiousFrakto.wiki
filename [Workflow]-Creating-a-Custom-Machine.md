@@ -67,22 +67,22 @@ See also: [Slots](https://github.com/DaedalusGame/RequiousFrakto/wiki/%5BDetails
 
 All the available ```ComponentFace``` options:
 ```
-ComponentFace.All()
-ComponentFace.Front()
-ComponentFace.Back()
-ComponentFace.Side()
-ComponentFace.FrontBack()
-ComponentFace.FrontSide()
-ComponentFace.BackSide()
-ComponentFace.None()
-ComponentFace.Up()
-ComponentFace.Down()
-ComponentFace.North()
-ComponentFace.South()
-ComponentFace.East()
-ComponentFace.West()
-ComponentFace.Horizontal()
-ComponentFace.Vertical()
+ComponentFace.all()
+ComponentFace.front()
+ComponentFace.back()
+ComponentFace.side()
+ComponentFace.frontBack()
+ComponentFace.frontSide()
+ComponentFace.backSide()
+ComponentFace.none()
+ComponentFace.up()
+ComponentFace.down()
+ComponentFace.north()
+ComponentFace.south()
+ComponentFace.east()
+ComponentFace.west()
+ComponentFace.horizontal()
+ComponentFace.vertical()
 ```
 
 
